@@ -1,0 +1,3 @@
+
+DELETE http://lb-f2b4282f.elb.localhost.localstack.cloud :4004/api/patients/98da0fd9-c930-427f-b116-c5632f4a611e
+Authorization: Bearer {{token}}

@@ -1,0 +1,12 @@
+### Creates a new patient entity
+POST http://lb-f2b4282f.elb.localhost.localstack.cloud :4004/api/patients
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "name": "Jox Doe",
+  "email": "joha173@example.com",
+  "address": "123 main street",
+  "dateOfBirth": "1995-09-09",
+  "registeredDate": "2024-11-28"
+}

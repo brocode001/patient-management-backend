@@ -1,0 +1,9 @@
+PUT http://localhost:4000/patients/87f85b42-54cc-456b-ba96-3e9fa6549337
+Content-Type: application/json
+
+  {
+    "address": "123 Main St, Springfield",
+    "dateOfBirth": "1985-06-15",
+    "email": "john.doe123@example.com",
+    "name": "John Doe updated"
+  }
